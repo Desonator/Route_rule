@@ -29,6 +29,8 @@ payload:
   - DOMAIN-SUFFIX,xv-ru.com
   - DOMAIN-SUFFIX,yandexwebcache.org
   - DOMAIN-SUFFIX,zerolab.net
+  - DOMAIN-SUFFIX,nexus-cdn.com
+  - DOMAIN-SUFFIX,nexusmods.com
 #Света
 #Google-Play
   - DOMAIN-SUFFIX,play.google.com
